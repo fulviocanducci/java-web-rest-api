@@ -3,6 +3,8 @@ package com.fulvio.web.api.service;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.lang.Nullable;
 import org.springframework.stereotype.Service;
@@ -29,8 +31,8 @@ public class CreditService {
     // /**
     // * @return
     // */
-    public List<CreditResponse> findAllLight() {
-        return repository.findAllLight();
+    public Page<CreditResponse> findAllLight(Pageable pageable) {
+        return repository.findAllLight(pageable);
     }
 
     /**

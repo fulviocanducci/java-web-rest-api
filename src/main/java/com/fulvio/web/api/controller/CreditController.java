@@ -6,10 +6,11 @@ import com.fulvio.web.api.dto.credit.CreditResponse;
 import com.fulvio.web.api.entity.Credit;
 import com.fulvio.web.api.mapper.CreditMapper;
 import com.fulvio.web.api.service.CreditService;
+
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 import org.springframework.web.bind.annotation.*;
 import jakarta.validation.Valid;
-
-import java.util.List;
 
 @RestController
 @RequestMapping(ApiRoutes.CREDITS)
@@ -24,8 +25,8 @@ public class CreditController {
     }
 
     @GetMapping
-    public List<CreditResponse> findAll() {
-        return service.findAllLight();
+    public Page<CreditResponse> findAll(Pageable pageable) {
+        return service.findAllLight(pageable);
     }
 
     @GetMapping("{id}")
