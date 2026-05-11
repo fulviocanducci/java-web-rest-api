@@ -26,9 +26,9 @@ public class CreditService {
                 .orElseThrow(() -> new ResourceNotFoundException("Crédito não encontrado"));
     }
 
-    /**
-     * @return
-     */
+    // /**
+    // * @return
+    // */
     public List<CreditResponse> findAllLight() {
         return repository.findAllLight();
     }

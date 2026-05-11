@@ -8,6 +8,11 @@ public class CreditResponse {
     public CreditResponse() {
     }
 
+    public CreditResponse(Integer id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
     public Integer getId() {
         return id;
     }
