@@ -7,6 +7,7 @@ import org.springframework.data.domain.Sort;
 import org.springframework.lang.Nullable;
 import org.springframework.stereotype.Service;
 
+import com.fulvio.web.api.dto.credit.CreditResponse;
 import com.fulvio.web.api.entity.Credit;
 import com.fulvio.web.api.execptions.ResourceNotFoundException;
 import com.fulvio.web.api.repository.CreditRepository;
@@ -23,6 +24,13 @@ public class CreditService {
     public Credit findById(Integer id) {
         return repository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Crédito não encontrado"));
+    }
+
+    /**
+     * @return
+     */
+    public List<CreditResponse> findAllLight() {
+        return repository.findAllLight();
     }
 
     /**

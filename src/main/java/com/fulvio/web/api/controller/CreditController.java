@@ -2,6 +2,7 @@ package com.fulvio.web.api.controller;
 
 import com.fulvio.web.api.config.ApiRoutes;
 import com.fulvio.web.api.dto.credit.CreditRequest;
+import com.fulvio.web.api.dto.credit.CreditResponse;
 import com.fulvio.web.api.entity.Credit;
 import com.fulvio.web.api.mapper.CreditMapper;
 import com.fulvio.web.api.service.CreditService;
@@ -23,8 +24,8 @@ public class CreditController {
     }
 
     @GetMapping
-    public List<Credit> findAll() {
-        return service.findAll();
+    public List<CreditResponse> findAll() {
+        return service.findAllLight();
     }
 
     @GetMapping("{id}")
