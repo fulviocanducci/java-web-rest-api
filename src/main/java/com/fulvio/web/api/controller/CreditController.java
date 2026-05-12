@@ -5,7 +5,7 @@ import com.fulvio.web.api.dto.credit.CreditRequest;
 import com.fulvio.web.api.dto.credit.CreditResponse;
 import com.fulvio.web.api.entity.Credit;
 import com.fulvio.web.api.mapper.CreditMapper;
-import com.fulvio.web.api.service.CreditService;
+import com.fulvio.web.api.services.CreditService;
 
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;

@@ -6,6 +6,6 @@ echo ============================
 echo Iniciando API Spring Boot...
 echo ============================
 
-call .\mvnw.cmd spring-boot:run
+call .\mvnw.cmd clean spring-boot:run
 
 pause
